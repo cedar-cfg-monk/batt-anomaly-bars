@@ -1,0 +1,1 @@
+Tallies battery stat anomalies from JSONL logs using UTC timestamps only and prints a minimal ASCII bar chart to the terminal.
